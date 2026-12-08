@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>want to make one of these? check out alexlol.neocities.org/pets</title>
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <style>
+    body {
+    background-color: black
+    }
+    </style>
+  </head>
+  <body>
+    <img id="niko">
+     <script>
+     var curpos = window.screenX + window.screenY
+    const searchParams = new URLSearchParams(window.location.search);
+    niko = document.getElementById("niko")
+    niko.src = searchParams.get("idle")
+    function getRandomInt(max) {
+  return Math.floor(Math.random() * max);
+}
+    var walkdir = "idle"
+    setInterval(function() {
+      
+      console.log(curpos)
+      
+      if (walkdir == "right") {
+    window.moveBy(searchParams.get("speed"),0)
+      }
+            if (walkdir == "left") {
+              
+    window.moveBy(-searchParams.get("speed"),0)
+
+      }
+            if (walkdir == "up") {
+    window.moveBy(0,-searchParams.get("speed"))
+      }
+            if (walkdir == "down") {
+    window.moveBy(0,searchParams.get("speed"))
+      }
+    }, 50)
+    setInterval(function() {
+                if (curpos == window.screenX * window.screenY) {
+                  if (walkdir == "left") {
+            walkdir = "right"
+            niko.src = searchParams.get("right")
+          }else if (walkdir == "right") { 
+            walkdir = "left"
+            niko.src = searchParams.get("left")
+          }else if (walkdir == "up") {
+            walkdir = "down"
+            niko.src = searchParams.get("down")
+          }else if (walkdir == "down") {
+            walkdir = "up"
+            niko.src = searchParams.get("up")
+          }
+                if (walkdir == "right") {
+    window.moveBy(searchParams.get("speed"),0)
+      }
+            if (walkdir == "left") {
+              
+    window.moveBy(-searchParams.get("speed"),0)
+
+      }
+            if (walkdir == "up") {
+    window.moveBy(0,-searchParams.get("speed"))
+      }
+            if (walkdir == "down") {
+    window.moveBy(0,searchParams.get("speed"))
+      }
+                }
+          curpos = window.screenX * window.screenY
+      },75)
+    setInterval(function() {
+      randint = getRandomInt(5)
+      niko = document.getElementById("niko")
+      if (randint == 0) {
+        walkdir = "idle"
+        niko.src = searchParams.get("idle")
+      }
+            if (randint == 1) {
+        walkdir = "right"
+        niko.src = searchParams.get("right")
+      }
+            if (randint == 2) {
+        walkdir = "left"
+        niko.src = searchParams.get("left")
+      }
+            if (randint == 3) {
+        walkdir = "up"
+        niko.src = searchParams.get("up")
+      }
+            if (randint == 4) {
+        walkdir = "down"
+        niko.src = searchParams.get("down")
+      }
+      }, 5000)
+  
+    </script>
+  </body>
+</html>
