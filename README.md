@@ -1,5 +1,5 @@
 <h1 align="center">WebPet</h1>
-<h1 align="center">desktop pets functioning from browser, thanks to browser pop ups</h1>
+<h3 align="center">desktop pets functioning from browser, thanks to browser pop ups</h1>
 <p></p>
 # editor
 [make custom pets here](https://alexlol.neocities.org/pets)
