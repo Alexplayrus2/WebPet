@@ -4,7 +4,7 @@
 #### [make custom pets here](https://alexlol.neocities.org/pets)
 you can also put a button on your website to share your pets
 # example pets
-these have different speed, window size and one uses static images while other uses gifs
+#### these have different speed, window size and one uses static images while other uses gifs
 ### Niko (OneShot)
 [<img width="96" height="96" alt="Niko (OneShot)" src="https://github.com/user-attachments/assets/10923895-3d43-41f0-905b-46027263a26f" />](https://htmlpreview.github.io/?https://github.com/Alexplayrus2/WebPet/blob/main/pets/niko.html)
 ### Cirno (Touhou Project)
