@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alex's site</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <script>
+    document.title = ">pets"
+    setInterval(() => {
+        if (document.title == ">") {
+          document.title = ">pets"
+        }
+        else {
+          document.title = ">"
+        }
+    }, 500);</script>
+<script>
+function petwindow()
+{
+  var peturl = "https://alexlol.neocities.org/petapi?right=" + document.getElementById("rightspr").value + "&left=" + document.getElementById("leftspr").value + "&up=" + document.getElementById("upspr").value + "&down=" + document.getElementById("downspr").value + "&idle=" + document.getElementById("idlespr").value + "&speed=" + document.getElementById("movespeed").value
+  window.open(peturl,"_blank", 'menubar=no,status=no,toolbar=noresizable=no,width=' + document.getElementById("winsize").value + ',height=' + document.getElementById("winsize").value + ',titlebar=no,alwaysRaised=yes');
+  document.getElementById("embedcopy").value = `<button onclick="window.open('` + peturl + `','_blank', 'menubar=no,status=no,toolbar=noresizable=no,width=` + document.getElementById("winsize").value + `,height=`+ document.getElementById("winsize").value +`,titlebar=no,alwaysRaised=yes');">click me</button>`
+}
+</script>
+    <!-- The style.css file allows you to change the look of your web pages.
+         If you include the next line in all your web pages, they will all share the same look.
+         This makes it easier to make new pages for your site. -->
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  </head>
+  <body>
+    
+    <h1>online desktop pet</h1>
+    <h3>pc + chrome/firefox recommended</h3>
+    <button onclick="petwindow()">spawn pet</button>
+    <h3>idle sprite url</h3>
+    <input id="idlespr" value="https://github.com/ajcamister4-debug/Desktopcirnochrome/blob/main/small/Idle.jpg?raw=true">
+        <h3>right sprite url</h3>
+    <input id="rightspr" value="https://github.com/ajcamister4-debug/Desktopcirnochrome/blob/main/small/forward.jpg?raw=true">
+        <h3>left sprite url</h3>
+    <input id="leftspr" value="https://github.com/ajcamister4-debug/Desktopcirnochrome/blob/main/small/back.jpg?raw=true">
+        <h3>up sprite url</h3>
+    <input id="upspr" value="https://github.com/ajcamister4-debug/Desktopcirnochrome/blob/main/small/up.jpg?raw=true">
+        <h3>down sprite url</h3>
+    <input id="downspr" value="https://github.com/ajcamister4-debug/Desktopcirnochrome/blob/main/small/down.jpg?raw=true">
+    <h3>move speed</h3>
+    <input id="movespeed" value ="3">
+    <h3>window size</h3>
+    <input id="winsize" value="275">
+    
+    <h3>embed copy paste (open a window with the pet first)</h3>
+    <input id="embedcopy">
+  </body>
+</html>
