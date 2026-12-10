@@ -42,6 +42,7 @@
             if (walkdir == "down") {
     window.moveBy(0,searchParams.get("speed"))
       }
+      window.resizeTo(searchParams.get("size"),searchParams.get("size"))
     }, 50)
     setInterval(function() {
                 if (curpos == window.screenX * window.screenY) {
