@@ -18,9 +18,9 @@
 <script>
 function petwindow()
 {
-  var peturl = "https://alexlol.neocities.org/petapi?right=" + document.getElementById("rightspr").value + "&left=" + document.getElementById("leftspr").value + "&up=" + document.getElementById("upspr").value + "&down=" + document.getElementById("downspr").value + "&idle=" + document.getElementById("idlespr").value + "&speed=" + document.getElementById("movespeed").value
-  window.open(peturl,"_blank", 'menubar=no,status=no,toolbar=noresizable=no,width=' + document.getElementById("winsize").value + ',height=' + document.getElementById("winsize").value + ',titlebar=no,alwaysRaised=yes');
-  document.getElementById("embedcopy").value = `<button onclick="window.open('` + peturl + `','_blank', 'menubar=no,status=no,toolbar=noresizable=no,width=` + document.getElementById("winsize").value + `,height=`+ document.getElementById("winsize").value +`,titlebar=no,alwaysRaised=yes');">click me</button>`
+  var peturl = "https://alexlol.neocities.org/petapi?right=" + document.getElementById("rightspr").value + "&left=" + document.getElementById("leftspr").value + "&up=" + document.getElementById("upspr").value + "&down=" + document.getElementById("downspr").value + "&idle=" + document.getElementById("idlespr").value + "&speed=" + document.getElementById("movespeed").value + "&size=" + document.getElementById("winsize").value
+  window.open(peturl,"_blank", 'menubar=no,status=no,toolbar=noresizable=yes,width=' + document.getElementById("winsize").value + ',height=' + document.getElementById("winsize").value + ',titlebar=no,alwaysRaised=yes');
+  document.getElementById("embedcopy").value = `<button onclick="window.open('` + peturl + `','_blank', 'menubar=no,status=no,toolbar=noresizable=yes,width=` + document.getElementById("winsize").value + `,height=`+ document.getElementById("winsize").value +`,titlebar=no,alwaysRaised=yes');">click me</button>`
 }
 </script>
     <!-- The style.css file allows you to change the look of your web pages.
@@ -46,7 +46,7 @@ function petwindow()
     <h3>move speed</h3>
     <input id="movespeed" value ="3">
     <h3>window size</h3>
-    <input id="winsize" value="275">
+    <input id="winsize" value="325">
     
     <h3>embed copy paste (open a window with the pet first)</h3>
     <input id="embedcopy">
